@@ -379,3 +379,5 @@ this version.
 - [ ] GitHub topics `relate` and `relate-neo4j-hackathon` (see `docs/DEVPOST.md` for the command)
 
 License: MIT. Relate is Apache-2.0 and belongs to its authors.
+
+_Author: Anshika Pandey_
