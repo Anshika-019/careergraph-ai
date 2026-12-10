@@ -1,0 +1,9 @@
+# Core (tested versions)
+relate-db==1.6.0        # Relate embedded graph database — import relate
+streamlit==1.68.0       # dashboard
+neo4j-viz==1.14.0       # interactive graph rendering (used via relate.viz)
+pypdf>=5.0              # PDF resume text extraction
+pandas>=2.2             # tables in the dashboard
+
+# Tests
+pytest>=8.0

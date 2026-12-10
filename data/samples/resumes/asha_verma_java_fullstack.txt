@@ -1,0 +1,29 @@
+Asha Verma
+Java Full Stack Developer | Pune, India
+asha.verma@example.com | +91-00000-00000 (sample data, fictional person)
+
+SUMMARY
+Java full stack developer with 3.5 years of experience building REST APIs and microservices for fintech products. Comfortable across Spring Boot back ends and Angular front ends, with a focus on clean code and unit testing.
+
+SKILLS
+Java 17, Spring Boot, Hibernate, Angular, TypeScript, MySQL, RabbitMQ, Docker, Jenkins, Git, JUnit, REST APIs, Microservices, Agile
+
+EXPERIENCE
+Software Engineer | FinServe Technologies | Sep 2024 - Present
+- Built 6 Spring Boot microservices for loan origination, persisting data in MySQL via Spring Data JPA
+- Introduced RabbitMQ messaging between payment and notification services, cutting API latency by 30%
+- Containerized services with Docker and maintained Jenkins pipelines for CI/CD
+- Wrote JUnit and Mockito tests, raising coverage from 45% to 80%
+
+Associate Software Engineer | CodeCraft Labs | Jul 2023 - Aug 2024
+- Developed Angular 14 dashboards in TypeScript consuming REST APIs
+- Implemented JWT authentication in a Java Spring Boot backend
+
+PROJECTS
+Expense Tracker — Angular, Spring Boot, MySQL
+- Full stack personal finance app with role-based access and monthly reports
+Interview Scheduler — Java, Spring Boot, Docker
+- Microservice that books interview slots and sends email reminders
+
+EDUCATION
+B.E. Computer Engineering, Savitribai Phule Pune University, 2023

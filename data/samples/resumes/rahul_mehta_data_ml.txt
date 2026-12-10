@@ -1,0 +1,28 @@
+Rahul Mehta
+Data Scientist | Bengaluru, India
+rahul.mehta@example.com (sample data, fictional person)
+
+SUMMARY
+Data scientist with 4 years of experience turning data into predictive models. Strong in Python, pandas and scikit-learn; recently building LLM prototypes with retrieval-augmented generation.
+
+TECHNICAL SKILLS
+Python, pandas, NumPy, scikit-learn, TensorFlow, SQL, PostgreSQL, Flask, Git, Machine Learning, Data Analysis, Prompt Engineering
+
+EXPERIENCE
+Data Scientist | RetailSense Analytics | Jan 2023 - Present
+- Built demand forecasting models with scikit-learn and TensorFlow, improving forecast accuracy by 18%
+- Served models through Flask REST APIs backed by PostgreSQL
+- Prototyped a RAG assistant over product manuals using the OpenAI API
+
+Data Analyst | Insightful Labs | Jan 2021 - Dec 2022
+- Performed exploratory data analysis with pandas and SQL for marketing teams
+- Automated weekly KPI reports in Python
+
+PROJECTS
+Churn Predictor — Python, scikit-learn, pandas
+- Gradient-boosted churn model with SHAP explanations
+Docs Q&A Bot — Python, OpenAI API, Flask
+- Retrieval-augmented chatbot answering questions over PDF manuals
+
+EDUCATION
+M.Sc. Statistics, University of Mumbai, 2020

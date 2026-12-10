@@ -1,0 +1,27 @@
+Priya Nair
+Cloud & DevOps Engineer | Hyderabad, India
+priya.nair@example.com (sample data, fictional person)
+
+SUMMARY
+DevOps engineer with 5 years of experience automating infrastructure and delivery pipelines on Azure and AWS.
+
+SKILLS
+Docker, Kubernetes, Helm, Azure, AWS, Terraform, Jenkins, GitHub Actions, Linux, Bash, Prometheus, Grafana, Python, Git
+
+EXPERIENCE
+Senior DevOps Engineer | CloudNova Systems | Apr 2022 - Present
+- Run 40+ microservices on Azure Kubernetes Service (AKS) using Helm charts
+- Wrote Terraform modules for networking and AKS clusters across 3 environments
+- Built GitHub Actions pipelines with automated security scanning
+- Set up Prometheus and Grafana observability with on-call alerting
+
+DevOps Engineer | ByteHarbor | Jan 2020 - Mar 2022
+- Migrated Jenkins jobs to declarative pipelines and Docker-based build agents
+- Managed AWS EC2 and S3 infrastructure with Python automation scripts
+
+PROJECTS
+Self-healing Cluster Lab — Kubernetes, Prometheus, Grafana
+- Home-lab cluster that restarts unhealthy pods and posts alerts to chat
+
+CERTIFICATIONS
+Certified Kubernetes Administrator (CKA); Microsoft Azure Administrator (AZ-104)

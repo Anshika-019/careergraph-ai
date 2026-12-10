@@ -1,0 +1,18 @@
+AI Engineer, Knowledge Graphs — GraphMind Labs
+Company: GraphMind Labs (fictional)
+
+What you'll do
+- Build LLM applications and AI agents with retrieval-augmented generation
+- Model knowledge graphs with Cypher on Neo4j or an embedded graph database
+- Ship Python services with FastAPI
+
+Requirements
+- 2+ years of Python
+- Experience with LangChain or LlamaIndex
+- Working knowledge of machine learning fundamentals
+- Docker for packaging services
+
+Nice to have
+- PyTorch
+- Experience with Relate by Neo4j
+- Cloud deployment on AWS or GCP

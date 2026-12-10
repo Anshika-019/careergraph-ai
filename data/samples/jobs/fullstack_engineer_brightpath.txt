@@ -1,0 +1,14 @@
+Full Stack Engineer — BrightPath Learning
+Company: BrightPath Learning (fictional)
+
+Must have
+- React and TypeScript for modern frontend development
+- Node.js or Java backend services exposing REST APIs
+- PostgreSQL
+- Git and code reviews
+- Unit testing and integration testing
+
+Nice to have
+- GraphQL
+- Docker
+- AWS

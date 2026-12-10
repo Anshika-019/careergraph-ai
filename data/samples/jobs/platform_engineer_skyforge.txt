@@ -1,0 +1,15 @@
+Platform Engineer — SkyForge
+Company: SkyForge (fictional)
+
+Requirements
+- 4+ years in DevOps or platform engineering
+- Kubernetes in production, including Helm
+- Terraform and infrastructure as code
+- AWS or Azure cloud platforms
+- CI/CD pipelines with GitHub Actions or Jenkins
+- Linux and shell scripting
+
+Preferred qualifications
+- Prometheus and Grafana for observability
+- Python or Go for tooling
+- Apache Kafka operations

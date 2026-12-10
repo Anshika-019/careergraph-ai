@@ -1,0 +1,23 @@
+Senior Backend Engineer (Java) — Nimbus Cloud
+Company: Nimbus Cloud (fictional)
+Location: Bengaluru / Remote
+
+About us
+Nimbus Cloud builds payment infrastructure for emerging-market fintechs.
+
+Requirements
+- 3+ years building backend services in Java with Spring Boot
+- Strong experience with PostgreSQL and relational database design
+- Event-driven architecture with Apache Kafka
+- Designing and operating microservices with REST APIs
+- Deploying services on Kubernetes
+- Hands-on experience with AWS
+- Automated testing with JUnit
+
+Nice to have
+- Terraform for infrastructure as code
+- Observability with Prometheus and Grafana
+- GitHub Actions for CI/CD
+
+Benefits
+- Health insurance, learning budget
